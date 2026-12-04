@@ -178,3 +178,5 @@ next step of this attack Stage 3 (handshake capture)?
 2. Rogue DHCP / ARP Spoofing
 3. Router Hijacking / DoS
 4. Signal Jamming / Channel Flooding *(theory only — RF transmission is a regulatory violation even on own property)*
+
+network vapt 
