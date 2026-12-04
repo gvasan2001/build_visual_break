@@ -4,18 +4,12 @@ import json
 import base64
 import datetime
 
-SECRET_KEY = "123"
+SECRET_KEY = "secret1"
 
 
 def create_jwt(user_id: int, username: str, role: str) -> str:
     """Creates a signed JWT token upon user login."""
-    payload = {
-        "user_id": user_id,
-        "username": username,
-        "role": role,
-        "iat": datetime.datetime.now(datetime.timezone.utc),
-        "exp": datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(minutes=30),
-    }
+    payload = {"iss":"portswigger","exp":1796392729,"sub":"administrator"}
     return jwt.encode(payload, SECRET_KEY, algorithm="HS256")
 
 

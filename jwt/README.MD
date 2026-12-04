@@ -118,3 +118,6 @@ except jwt.InvalidAlgorithmError as err:
   2. They delete the signature after the second dot (`Header.Payload.`).
   3. Older or misconfigured servers see `"alg": "none"` and treat the missing signature as valid.
 * **The Fix:** Hardcode the exact expected algorithm on your server (e.g., `algorithms=["HS256"]` or `algorithms=["RS256"]`) and never include `"none"` in the allowed list.
+
+### Break #4: Weak Secret Key (`"alg": "HS256"`)
+* **The Mistake:** JWTs use different signing algorithms. While some algorithms rely on a public and private key pair, symmetric algorithms like HS256 rely on a single shared secret (similar to a password). If a developer uses a weak secret, an attacker can brute-force it, crack the token, and forge new tokens with whatever data they want.

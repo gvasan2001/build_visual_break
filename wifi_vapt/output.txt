@@ -1,0 +1,16 @@
+CH  1 ][ Elapsed: 6 s ][ 2026-12-04 20:34 
+
+ BSSID              PWR RXQ  Beacons    #Data, #/s  CH   MB   ENC CIPHER  AUTH ESSID
+
+ 8C:13:E2:5B:85:7D  -34 100       59       29    8   1  130   WPA2 CCMP   PSK  Gokulavasan                     
+
+ BSSID              STATION            PWR    Rate    Lost   Frames  Notes  Probes
+
+ 8C:13:E2:5B:85:7D  AC:B6:87:56:F4:25  -68    0 -24e     0        6                                             
+                                       
+ 8C:13:E2:5B:85:7D  5E:D1:19:93:D2:C0  -22   24e- 1   1377       47  
+ 
+ 
+ 
+ 
+ 8C:13:E2:5B:85:7D  20:1E:88:63:E6:E7  -30    0 - 6e     0       10       
